@@ -1,0 +1,17 @@
+{
+  "name": "p2p-webshare-signaling",
+  "version": "1.0.0",
+  "description": "Lightweight signaling server for P2P Web Share — relays WebRTC SDP/ICE messages only",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nanoid": "^5.1.2",
+    "socket.io": "^4.8.1"
+  }
+}
